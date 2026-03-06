@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 新配色方案 -->
+    <!-- 深蓝：顶栏渐变起始色、主要强调文字、悬浮球主色、底部导航选中色 -->
+    <color name="primary">#2E67B1</color>
+    <color name="primary_foreground">#FFFFFF</color>
+    
+    <!-- 金黄：渐变终止色、卡片边框、会员徽章、悬浮球波纹、底部导航分割线 -->
+    <color name="secondary">#FBD35A</color>
+    <color name="secondary_foreground">#2E67B1</color>
+    
+    <!-- 柔黄奶油：全页背景底色、切换控件底色、卡片内填充色 -->
+    <color name="background">#FFFACD</color>
+    <color name="foreground">#2E67B1</color>
+    
+    <!-- 卡片 -->
+    <color name="card">#FFFACD</color>
+    <color name="card_foreground">#2E67B1</color>
+    
+    <!-- 强调色 -->
+    <color name="accent">#FBD35A</color>
+    <color name="accent_foreground">#2E67B1</color>
+    
+    <!-- 警告色 -->
+    <color name="destructive">#D4183D</color>
+    <color name="destructive_foreground">#FFFFFF</color>
+    
+    <!-- 边框 -->
+    <color name="border">#FBD35A</color>
+    
+    <!-- 其他 -->
+    <color name="muted">#FFF8DC</color>
+    <color name="muted_foreground">#2E67B1</color>
+    <color name="input_background">#FFFACD</color>
+    <color name="switch_background">#FBD35A</color>
+    
+    <!-- 图表颜色 -->
+    <color name="chart_1">#FBD35A</color>
+    <color name="chart_2">#2E67B1</color>
+    <color name="chart_3">#2E67B1</color>
+    <color name="chart_4">#10B981</color>
+    <color name="chart_5">#FBD35A</color>
+    
+    <!-- 侧边栏 -->
+    <color name="sidebar">#FFFACD</color>
+    <color name="sidebar_foreground">#2E67B1</color>
+    <color name="sidebar_primary">#2E67B1</color>
+    <color name="sidebar_primary_foreground">#FFFFFF</color>
+    <color name="sidebar_accent">#FFFACD</color>
+    <color name="sidebar_accent_foreground">#2E67B1</color>
+    <color name="sidebar_border">#FBD35A</color>
+    
+    <!-- 原有颜色 -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#9333EA</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
